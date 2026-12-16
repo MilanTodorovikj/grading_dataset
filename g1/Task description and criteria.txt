@@ -1,0 +1,41 @@
+Your task is to model a system for organizing ski competitions.
+For each competition, information is stored about its name, location, prize fund, and the disciplines that are part of that competition. For each discipline, information is stored about its name and the equipment required to perform it. One discipline can be part of multiple competitions. 
+Competitions are held periodically, and for each held competition, information is stored about the start and end dates and the judges who officiated at it. For each judge, information is stored about their first name, last name, experience (in years), and the discipline they are qualified for. Each edition of a competition may have different judges, and the exact date on which a judge was assigned to officiate a competition is known.
+For skiers, information is stored about their first name, last name, points in the overall ranking list, and their sponsors. One sponsor can sponsor multiple skiers, and the amount of the sponsorship is known. For skiers, it is known in which held competition and in which discipline they participated, how many points they earned, and the ranking position in which they finished.
+Draw the ER diagram for the ski competition organization system, write the relations, and identify or propose primary and foreign keys.
+
+
+
+
+
+Criteria:
+Entities - 2 points (x6 = 12)
+Multivalued attribute - 2 points
+Weak entity - 2 points
+Identifying relationship - 3 (2 for identifying, 1 for cardinality)
+M:N relationships - 1 for having it, 2 for cardinality, 1 for attributes:
+ Skier-Sponsor - 4
+ Discipline-Competition 3
+ Judge-Held competition - 4
+1:N relationship - 3 
+Ternary relationship - 7 (3 for cardinalities, 1 for attributes, 3 for included entities)
+incorrectly drawn ER diagram (arrows, etc.): -3
+
+
+
+Example with all points:
+part		max
+Skier		2
+Competition		2
+Discipline		2
+Multivalued attribute equipment		2
+Judge		2
+Sponsor		2
+Held competition		2
+Held competition weak		2
+Identifying relationship		3
+Skier-Sponsor		4
+Discipline-Competition		3
+Judge-Held competition		4
+Judge-Discipline		3
+Ternary relationship (Skier-Discipline-Held competition)		7

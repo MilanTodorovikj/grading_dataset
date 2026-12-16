@@ -1,0 +1,38 @@
+Your task is to model a system for organizing international music festivals.
+For each festival, its name and a short description are known. Festivals are held annually in the form of editions, and for each festival edition the start and end dates are additionally known. Each festival has at least one edition.
+For each held festival edition, its patrons are known. For each patron, the code, patron name, and the city and country of origin are known. Patrons may support multiple festival editions. For each patronage, information about the amount of support and the patronage type (which can be regular or main patron) must be stored.
+Each festival edition consists of multiple stages on which the performances take place. For each stage, the name, code, capacity, and the technologies it supports are known. Over time, a stage may be part of multiple festival editions. Multiple performers perform at the festivals, and it is known on which stage each performer performs and how long their performance lasts. For each performer, the performer's name, country of origin, and biography are known. Performers may be registered as soloists or as groups. For soloists, the first name, last name, and date of birth are additionally known. For groups, the year of founding is known. Groups consist of multiple soloists.
+
+Draw the ER diagram for the music festival organization system, write the relations, and identify or propose primary and foreign keys.
+
+
+Criteria:
+Entities - 2 points (x6 = 12)
+Weak entity - 4 points (2 for having it as an entity and 2 for weak)
+Multivalued attribute - 2 points
+Identifying relationship - 3 (2 for identifying, 1 for cardinality)
+M:N relationships - 4 (1 for having it, 2 for cardinality, 1 for attributes):
+ 	Patronage - 4
+ 	Stage-Festival edition - 3
+1:N relationship - 3 (1 for having it, 2 for cardinality):
+	Member - 3
+Ternary relationship - 5 (3 for cardinalities, 1 for attributes, 1 for included entities)
+Disjointness - 4 (1 entities, 2 disjoint, 1 total participation)
+incorrectly drawn ER diagram (arrows, etc.): -3
+
+
+Example with all points:
+Performer - 2
+Soloist - 2
+Group - 2
+Stage - 2
+Festival - 2
+Patron - 2
+Festival edition - 4 
+Technology - 2
+Festival-Fest. edition - 3 (cardinality - 1, id. rel. - 2)
+Patron-Fest. edition - 4 (exists - 1, cardinality - 2, attributes - 1)
+Stage-Fest. edition - 3 (exists - 1, cardinality - 2)
+Soloist-Group - 3 (exists - 1, cardinality - 2)
+Stage-Performer-Fest. edition - 5 (cardinality - 3, attributes - 1, entities - 1)
+Specialization - 4 (1 entities, 2 disjoint, 1 total participation)

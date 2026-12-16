@@ -1,0 +1,35 @@
+Your task is to model a system for organizing scientific conferences.
+For each scientist, information is stored about their first name, last name, academic title, number of citations, and the universities where they have worked. The period (date from and date to) during which each scientist worked at each of their universities is known.
+For conferences, information is stored about the name, the sponsors, and the fields covered by the conference. For each field, information is stored about its name and the citation format for papers in that field. One field can be part of multiple conferences. Conferences are held periodically, and for each held conference, data is stored about the start and end dates, the location, and the reviewers who review the papers. For each reviewer, it is known how many papers they need to review at a particular edition of a conference. For reviewers, their first name, last name, experience (in years), and the field they specialize in are known.
+Scientists submit papers to the conference, and it is known which scientist submitted a paper in which field and at which edition, with information stored about the title and status of the paper (whether it is accepted or rejected).
+Draw the ER diagram for the scientific conference organization system, write the relations, and identify or propose primary and foreign keys.
+
+Criteria:
+Entities - 2 points (x6 = 12)
+Multivalued attribute - 2 points	
+Weak entity - 2 points
+Identifying relationship - 3 (2 for identifying, 1 for cardinality)
+M:N relationships - 1 for having it, 2 for cardinality, 1 for attributes:
+ Scientist-University - 4
+ Field-Conference 3
+ Reviewer-Held conference - 4
+1:N relationship - 3
+Ternary relationship - 7 (3 for cardinalities, 1 for attributes, 3 for included entities)
+incorrectly drawn ER diagram (arrows, etc.): -3
+
+
+
+Example with all points
+University - 2
+Scientist - 2
+Field - 2
+Conference - 2
+Held conference - 4
+Reviewer - 2
+Sponsors - 2
+Conference-Held conf. - 3 (cardinality - 1, id. rel. - 2)
+Scientist-University - 4 (exists - 1, cardinality - 2, attributes - 1)
+Field-Conference - 3 (exists - 1, cardinality - 2)
+Reviewer-Held conference - 4 (exists - 1, cardinality - 2, attributes - 1)
+Field-Reviewer - 3 (exists - 1, cardinality - 2)
+Scientist-Field-Held conf. - 7 (cardinality - 3, attributes - 1, entities - 3)

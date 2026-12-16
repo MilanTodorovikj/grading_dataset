@@ -1,0 +1,39 @@
+Your task is to model a system for organizing marathons.
+For each marathon, its name and organizer are known. Marathons are held annually, and for each edition of a marathon the start and end dates are additionally known. Each marathon has at least one edition. 
+For each held marathon, its sponsors are known. For each sponsor, the code, sponsor name, email, and phone number are known. Sponsors may sponsor multiple marathon editions. For each sponsorship, information about the budget size and the sponsorship type (which can be gold, silver, or bronze sponsor) must be stored.
+Each marathon edition consists of multiple routes that are run. For each route, the name, code, length in kilometers, and the locations (checkpoints) it covers are known. Over time, a route may be part of multiple marathon editions. Multiple participants may take part in marathons, and it is known which route each participant runs and how much time they needed to finish the marathon. For each participant, the identification number and the registration date and time are known. Participants may be registered as an individual or as a team. For individual participants, the first name, last name, and date of birth are additionally known. For teams, the team name is known. Teams consist of multiple individuals.
+Draw the ER diagram for the marathon organization system, write the relations, and identify or propose primary and foreign keys.
+
+
+Criteria:
+Entities - 2 points (x6 = 12)
+Weak entity - 4 points (2 for having it as an entity and 2 for weak)
+Multivalued attribute - 2 points
+Identifying relationship - 3 (2 for identifying, 1 for cardinality)
+M:N relationships - 4 (1 for having it, 2 for cardinality, 1 for attributes):
+ 	Sponsorship - 4
+ 	Route-Marathon edition - 3
+1:N relationship - 3 (1 for having it, 2 for cardinality):
+	Member - 3
+Ternary relationship - 5 (3 for cardinalities, 1 for attributes, 1 for included entities)
+Disjointness - 4 (1 entities, 2 disjoint, 1 total participation)
+incorrectly drawn ER diagram (arrows, etc.): -3
+
+
+
+part	points	max
+Marathon	2	2
+Sponsor	2	2
+Route	2	2
+multivalued attribute location	2	2
+Participant	2	2
+Individual	2	2
+Team	2	2
+Held marathon	2	2
+Held marathon weak	2	2
+identifying relationship	3	3
+Sponsor-Edition	4	4
+Route-Edition	3	3
+Individual-Team	3	3
+Route-Participant-Edition	5	5
+specialization	4	4

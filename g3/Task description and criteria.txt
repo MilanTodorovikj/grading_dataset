@@ -1,0 +1,43 @@
+You have a task modeling a ski equipment rental system.
+For each company that rents ski equipment, its unique name, contact information, and the different locations where it operates are known. Companies rent ski equipment to skiers, and for each rental a record is kept of the rental period, total price, and deposit paid. For the ski equipment being rented (skis, snowboard, or boots), the ID code, brand, and year of manufacture are recorded. Additionally, for skis, information about their type is stored, while for boots their size is recorded. For skiers, it is necessary to store their full name, date of birth, and shoe size (note that in rare cases two skiers may have the same full name).
+Occasionally, one of the rental companies may organize a giveaway, for which the name, start date, and end date are recorded. Each skier may apply to multiple giveaways, and for each application a unique number is generated. For giveaway winners, the system stores the drawing date, the selected skier, and the SkiPass that was awarded. For SkiPasses, the code, type, and name of the pass are recorded.
+Draw the ER diagram for the ski equipment rental system.
+
+
+
+Example with full points:
+
+ 	Max points	Points earned
+Entities
+Company	1	1
+Equipment	1	1
+Skis	1	1
+Snowboard	1	1
+Boots	1	1
+Skier	1	1
+SkiPass	1	1
+Giveaway	1	1
+Giveaway - weak ent.	1	1
+Multivalued attributes
+Locations	1	1
+Relationships
+Company-Giveaway	 
+exists	1	1
+cardinality	1	1
+Skier-Giveaway	 
+exists	1	1
+cardinality	2	2
+attributes	1	1
+Equipment-Company-Skier	 
+exists	1	1
+cardinality	2	2
+attributes	1	1
+Skier-SkiPass-Giveaway	 
+exists	1	1
+cardinality	2	2
+attributes	1	1
+Inheritance	 
+correct entities	1	1
+disjoint	1	1
+total participation	1	1
+Total points	27
